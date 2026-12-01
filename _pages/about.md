@@ -31,6 +31,10 @@ Ziye Wang, Ronghui You, Haitao Han, **Wei Liu**, Fengzhu Sun\*, and Shanfeng Zhu
 
 Competition awards
 ======
+* 2026 · CASP17 — All-group rankings on human targets
+    * **Rank 1, Protein–RNA complexes** (Phase 2, Best). Team: luoshu_server. [[Link](https://predictioncenter.org/casp17/leaderboard_hybrid.cgi?submitted=1&formula=primary&model_type=best&t_easy=on&t_medium=on&t_hard=on&stage2=on&gr_type=all)]
+    * **Top 5, RNA monomers** (Model 1). Team: bianque. [[Link](https://predictioncenter.org/casp17/leaderboard_rna_monomer.cgi?submitted=1&formula=primary&model_type=first&t_easy=on&t_medium=on&t_hard=on&gr_type=all)]
+    * **Top 5, RNA multimers** (Best). Team: camel2000. [[Link](https://predictioncenter.org/casp17/leaderboard_rna_multimer.cgi?submitted=1&formula=primary&model_type=best&t_easy=on&t_medium=on&t_hard=on&gr_type=all)]
 * 2024, CASP 16, Rank 1 in ”Per-atom/per-residue accuracy estimates” Track (Group Name: PLMFold). [[LINK](https://predictioncenter.org/casp16/zscores_EMA.cgi)]
 * 2023, Kaggle — CAFA 5 Protein Function Prediction, Rank 1 in the Leaderboard (Group Name: GOCurator). [[LINK](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/466917)]
 * 2021, China Computer Federation Bioinformatics Conference Challenge 2, Rank 3.
